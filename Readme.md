@@ -550,6 +550,3 @@ LibraQuiz1/
     │   └── pages/                      # Role Portals (admin, student, teacher, librarian)
     ├── package.json
     └── vite.config.js
-```
-
----
